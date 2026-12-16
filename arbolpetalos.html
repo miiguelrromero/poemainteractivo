@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Pétalos</title>
+<meta name="claude:search" content="Pequeña experiencia interactiva nocturna: un árbol en flor bajo la luna con pétalos que caen lentamente. Aparecen frases en letra Italianno, suenan risas y ambiente de noche, y arrastrando el cursor se sopla un viento que mueve pétalos y palabras. Termina fundiéndose a negro.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italianno&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="arbolpetalos.css">
+
+</head>
+<body>
+<div id="bg" class="fix"></div>
+<div id="shade" class="fix"></div>
+<canvas id="c" class="fix"></canvas>
+<div id="texto" class="fix">
+  <div class="frase" data-t="y los dos nos miramos y sonreímos"></div>
+  <div class="frase" data-t="mientras que el viento afuera suspira y llora!"></div>
+</div>
+<div id="pista"></div>
+<div id="negro" class="fix"></div>
+<audio id="amb" src="assets/noche_sonido_de_ambiente.mp3" loop preload="auto"></audio>
+<audio id="ris" src="assets/risas.mp3" preload="auto"></audio>
+<script src="arbolpetalos.js"></script>
+</body>
+</html>
